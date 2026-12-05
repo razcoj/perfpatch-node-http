@@ -1,0 +1,47 @@
+{
+	"name": "@perfpatch/node-http",
+	"version": "0.1.0",
+	"description": "The node-http adapter of Perfpatch.",
+	"keywords": [
+		"perfpatch",
+		"pxdl",
+		"web-performance",
+		"html",
+		"middleware",
+		"express",
+		"connect",
+		"fastify",
+		"koa",
+		"nextjs"
+	],
+	"license": "Apache-2.0",
+	"author": "Razvan Cojocariu",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/razcoj/perfpatch-node-http.git"
+	},
+	"type": "module",
+	"exports": {
+		".": "./dist/node_http.js"
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"prepack": "rm -rf dist && tsc -p .",
+		"test": "tsc -p test && node --test 'build/test/*.test.js'"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"dependencies": {
+		"@perfpatch/core": "0.1.0"
+	},
+	"devDependencies": {
+		"@types/node": "^24.19.2",
+		"typescript": "^5.9.3"
+	},
+	"engines": {
+		"node": "^20.16.0 || >=22.3.0"
+	}
+}
