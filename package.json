@@ -1,11 +1,13 @@
 {
 	"name": "@perfpatch/node-http",
-	"version": "0.1.0",
-	"description": "The node-http adapter of Perfpatch.",
+	"version": "0.1.1",
+	"description": "Applies page speed optimization plans to the HTML that a Node http handler produces: Express, Fastify, Koa, etc.",
 	"keywords": [
 		"perfpatch",
 		"pxdl",
+		"pagegym",
 		"web-performance",
+		"core-web-vitals",
 		"html",
 		"middleware",
 		"express",
@@ -16,6 +18,7 @@
 	],
 	"license": "Apache-2.0",
 	"author": "Razvan Cojocariu",
+	"homepage": "https://perfpatch.com",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/razcoj/perfpatch-node-http.git"
@@ -35,7 +38,7 @@
 		"access": "public"
 	},
 	"dependencies": {
-		"@perfpatch/core": "0.1.0"
+		"@perfpatch/core": "0.1.1"
 	},
 	"devDependencies": {
 		"@types/node": "^24.19.2",
