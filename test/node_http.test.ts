@@ -918,7 +918,8 @@ function getReport(response: Response): string | null
 }
 
 
-// Starts `server` on a free port of 127.0.0.1, and returns its origin, such as http://127.0.0.1:38213.
+// Starts `server` on a free port of 127.0.0.1, and returns its origin, such as
+// http://127.0.0.1:38213.
 async function listen(server: Server): Promise<string>
 {
 	await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', () => resolve()));

@@ -27,7 +27,7 @@ export class NodeHttpInterceptor
 	// replaced them: Node's, or those of an earlier middleware such as compression().
 	private readonly original_methods: IResponseMethods;
 
-	// The page from the decision to buffer it until it goes out.
+	// The buffer of the page while the page is buffered, and null otherwise.
 	private page: NodeHttpBuffer | null = null;
 
 

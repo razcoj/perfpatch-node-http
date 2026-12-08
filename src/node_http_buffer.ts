@@ -61,7 +61,7 @@ export class NodeHttpBuffer
 
 		this.res.setHeader(Report.HEADER_NAME, result.report);
 
-		// Node destroys the socket when the Content-Length disagrees with the body.
+		// Node destroys the socket when the Content-Length differs from the length of the body.
 		if (this.res.hasHeader('transfer-encoding'))
 			this.res.removeHeader('content-length');
 		else
